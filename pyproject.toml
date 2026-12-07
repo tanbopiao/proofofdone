@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proofofdone"
+version = "0.1.0"
+description = "Give AI agents trustworthy delivery: criteria-first, artifact acceptance, rework logging. 纯标准库三件套：判据前置、产物验收、失败回炉。"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "Apache-2.0" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["agents", "verification", "acceptance", "criteria", "rework"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+proofofdone = "proofofdone.cli:main"
+
+[tool.setuptools]
+packages = ["proofofdone"]
