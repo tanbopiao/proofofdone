@@ -88,3 +88,9 @@ python3 verify.py    # 逐项 PASS/FAIL，全部通过退出码 0
 ## 许可
 
 Apache-2.0。社区实践工具，不构成任何官方认证。
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
