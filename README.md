@@ -7,6 +7,7 @@
 
 ## 解决什么问题
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 AI 智能体交付最常见的三类失信：
 
 1. **做完才发现理解错了**——开工前没定「什么叫做完」；
@@ -94,3 +95,15 @@ Apache-2.0。社区实践工具，不构成任何官方认证。
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is proofofdone?**
+proofofdone · 智能体可信交付三件套 (proofofdone) — AI 智能体交付最常见的三类失信：. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
