@@ -1,5 +1,8 @@
 # proofofdone · 智能体可信交付三件套
 
+[![PyPI](https://img.shields.io/pypi/v/proofofdone-agent.svg)](https://pypi.org/project/proofofdone-agent/)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 > **先定尺子，再动手；产物对拍，口头不算；失败回炉，下次不踩。**
 > 纯 Python 标准库，零第三方依赖，不依赖任何私有基础设施。
 >
